@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+dist/
+# The key that signs the app. Keep it safe and never publish it.
+keystore/

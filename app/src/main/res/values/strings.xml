@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foyer</string>
+    <string name="popup_service_about">Shows who’s at the door over whatever you’re watching. Foyer uses this only to show its pop-up. It doesn’t read your screen or what you type.</string>
+</resources>
